@@ -1,0 +1,163 @@
+/* SECTION */
+.tech-section {
+  background: #f9f9f9;
+  padding: 20px 0px;
+  padding-bottom: 60px; 
+}
+
+/* HEADING */
+.tech-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tech-heading h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 0;
+  color: #222;
+}
+
+.tech-heading h3 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.tech-green {
+  color: #2ecc71;
+}
+
+/* FULL WIDTH WHITE BAR */
+.tech-bar {
+ width: 100%;
+margin: 0;
+  background: white;
+  padding: 15px 0;
+  overflow: hidden;
+}
+
+/* SCROLL WRAPPER */
+.tech-scroll {
+  display: flex;
+  gap: 30px;
+  animation: techMove 18s linear infinite;
+  white-space: nowrap;
+}
+
+/* PAUSE ANIMATION ON HOVER */
+.tech-bar:hover .tech-scroll {
+  animation-play-state: paused;
+}
+
+/* INDIVIDUAL TECH BOX */
+.tech-box {
+  min-width: 120px;
+  height: 120px;
+  background: #ffffff;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.tech-box:hover{
+    cursor: pointer;
+}
+
+/* ICON */
+.tech-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  transition: transform 0.6s ease-in-out;
+}
+
+
+.tech-box:hover .tech-icon {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* NAME */
+.tech-name {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* ANIMATION */
+@keyframes techMove {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+/* ==========================
+   RESPONSIVE
+========================== */
+
+/* Small devices (mobiles, < 576px) */
+@media (max-width: 576px) {
+  .tech-heading h2, .tech-heading h3 {
+    font-size: 28px;
+  }
+
+  .tech-bar {
+    padding: 10px 0;
+  }
+
+  .tech-scroll {
+    gap: 15px;
+    animation: techMove 20s linear infinite; /* slower for small screens */
+  }
+
+  .tech-box {
+    min-width: 90px;
+    height: 90px;
+    padding: 10px;
+  }
+
+  .tech-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .tech-name {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+}
+
+/* Extra small devices (very small mobiles, < 480px) */
+@media (max-width: 480px) {
+  .tech-heading h2, .tech-heading h3 {
+    font-size: 24px;
+  }
+
+  .tech-bar {
+    padding: 8px 0;
+  }
+
+  .tech-scroll {
+    gap: 10px;
+    animation: techMove 22s linear infinite; /* slightly slower for smoother effect */
+  }
+
+  .tech-box {
+    min-width: 80px;
+    height: 80px;
+    padding: 8px;
+  }
+
+  .tech-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .tech-name {
+    font-size: 11px;
+    margin-top: 4px;
+  }
+}

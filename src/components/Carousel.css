@@ -1,0 +1,423 @@
+/* GRID BACKGROUND SECTION — STRONG FADE ON ALL 4 SIDES */
+.carousel-section {
+  position: relative;
+  width: 100%;
+  padding: 120px 20px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+
+  /* GRID */
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 60px 60px;
+  
+  mask-image: radial-gradient(
+    ellipse 55% 75% at center,
+    rgba(0, 0, 0, 1) 65%,  
+    rgba(0, 0, 0, 0) 100%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 55% 75% at center,
+    rgba(0, 0, 0, 1) 65%,  
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+/* MAX WIDTH WRAPPER */
+.carousel-container {
+  max-width: 1300px;
+  margin: auto;
+  text-align: center;
+}
+
+/* AVAILABILITY BADGE */
+.availability-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(217, 217, 217, 0.65);
+  backdrop-filter: blur(10px);
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ONLINE DOT WITH MICRO-MOTION */
+.online-dot {
+  width: 10px;
+  height: 10px;
+  background: #2ecc71;
+  border-radius: 50%;
+  box-shadow: 0 0 0 rgba(46, 204, 113, 0.6);
+  animation: pulseGlow 1.8s infinite;
+}
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(46, 204, 113, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(46, 204, 113, 0);
+  }
+}
+
+/* MAIN NAME */
+.hero-name {
+  font-size: 58px;
+  font-weight: 700;
+  margin: 10px 0 5px;
+}
+
+/* ROTATING ROLE */
+.hero-role {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  white-space: nowrap;
+  display: inline-flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hero-role-static {
+  color: #333;
+}
+
+/* FADE WORD WRAPPER */
+.fade-word-wrapper {
+  display: inline-block;
+  width: 140px;  /* width of longest word */
+  text-align: center;
+  position: relative;
+}
+
+.fade-text {
+  display: inline-block;
+  color: #2ecc71;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out, filter 0.6s ease-in-out;
+  will-change: opacity, filter, text-shadow;
+}
+
+.fade-text.visible {
+  opacity: 1;
+  filter: blur(0px);
+  text-shadow: 0 0 12px rgba(46, 204, 113, 0.25);
+}
+
+.fade-text.hidden {
+  opacity: 0;
+  filter: blur(6px);
+}
+
+/* DESCRIPTION */
+.hero-description {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+}
+
+
+.btn-icon {
+  font-size: 18px;
+}
+
+.primary {
+  background: #2ecc71;
+  color: white;
+}
+
+.primary:hover {
+  background: #27ae60;
+}
+
+.secondary {
+  background: #333;
+  color: white;
+}
+
+.secondary:hover {
+  background: #000;
+}
+
+/* EXPERIENCE + PROJECTS */
+.hero-stats {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+}
+/* ==================== Responsive Media Queries ==================== */
+
+/* Tablets & smaller laptops */
+@media (max-width: 1024px) {
+  .carousel-section {
+    padding: 100px 20px;
+    background-size: 50px 50px; /* slightly smaller grid */
+  }
+
+  .hero-name {
+    font-size: 48px;
+  }
+
+  .hero-role {
+    font-size: 28px;
+    gap: 6px;
+  }
+
+  .fade-word-wrapper {
+    width: 120px; /* adjust longest word */
+  }
+
+  .hero-description {
+    font-size: 16px;
+    max-width: 600px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 15px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile devices (phones) */
+@media (max-width: 768px) {
+  .carousel-section {
+    padding: 80px 15px;
+    background-size: 40px 40px; /* more compact grid */
+  }
+
+  .hero-name {
+    font-size: 36px;
+  }
+
+  .hero-role {
+    font-size: 22px;
+    gap: 4px;
+  }
+
+  .fade-word-wrapper {
+    width: 100px; /* smallest word wrapper */
+  }
+
+  .hero-description {
+    font-size: 15px;
+    max-width: 90%;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .availability-badge {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .online-dot {
+    width: 8px;
+    height: 8px;
+  }
+}
+
+/* Extra small phones (under 480px) */
+@media (max-width: 480px) {
+  .carousel-section {
+    padding: 60px 10px;
+    background-size: 30px 30px;
+  }
+
+  .hero-name {
+    font-size: 28px;
+  }
+
+  .hero-role {
+    font-size: 20px;
+    gap: 3px;
+  }
+
+  .fade-word-wrapper {
+    width: 90px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .hero-stats {
+    font-size: 13px;
+  }
+
+  .availability-badge {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}
+/* Buttons responsive fix */
+@media (max-width: 768px) {
+  .hero-buttons {
+    flex-direction: row; /* keep buttons inline */
+    justify-content: center;
+    gap: 12px; /* smaller gap for compact layout */
+  }
+
+  .btn {
+    padding: 10px 18px; /* slightly smaller padding */
+    font-size: 15px;
+    white-space: nowrap; /* prevent wrapping */
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-buttons {
+    flex-direction: row; /* still inline */
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+}
+/* Extra small phones (under 480px) */
+@media (max-width: 480px) {
+  .carousel-section {
+    padding: 60px 10px;
+    background-size: 30px 30px;
+  }
+
+  .hero-name {
+    font-size: 28px;
+  }
+
+  .hero-role {
+    font-size: 20px;
+    gap: 3px;
+  }
+
+  .fade-word-wrapper {
+    width: 90px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  /* Buttons stacked but natural width */
+  .hero-buttons {
+    flex-direction: column; /* stack vertically */
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    width: auto; /* natural width */
+  }
+
+  .hero-stats {
+    font-size: 13px;
+  }
+
+  .availability-badge {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}
+
+/* Mobile devices (phones) */
+@media (max-width: 768px) {
+  .carousel-section {
+    padding: 80px 15px;
+    background-size: 40px 40px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    max-width: 90%;
+    margin-top: 15px; /* reduced from 20px */
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+    margin-top: 30px; /* reduced from 50px */
+  }
+}
+
+/* Extra small phones (under 480px) */
+@media (max-width: 480px) {
+  .carousel-section {
+    padding: 60px 10px;
+    background-size: 30px 30px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    margin-top: 12px; /* reduced */
+  }
+
+  .hero-stats {
+    font-size: 13px;
+    margin-top: 25px; /* reduced */
+  }
+}

@@ -1,0 +1,311 @@
+.allproj-wrapper {
+  background: #fff;
+  padding: 40px 20px;
+}
+.allproj-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Top Bar */
+.allproj-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.allproj-backbtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.allproj-backbtn:hover {
+  color: #2ecc71;
+}
+
+.allproj-backicon {
+  font-size: 18px;
+}
+
+.allproj-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* Grid */
+.allproj-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+/* Card */
+.allproj-card {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.08);
+  padding-bottom: 25px;
+}
+
+.allproj-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Title + desc */
+.allproj-card-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 20px 20px 8px;
+  color: #333;
+}
+
+.allproj-card-desc {
+  font-size: 15px;
+  color: #555;
+  margin: 0 20px 15px;
+  line-height: 1.6;
+}
+
+/* Points */
+.allproj-features {
+  margin: 0 20px 15px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.allproj-features li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.allproj-tick {
+  color: #2ecc71;
+  font-size: 18px;
+}
+
+/* Tech Badges */
+.allproj-techbadges {
+  margin: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.allproj-techbadges span {
+  background: #f9f9f9;
+  padding: 7px 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Buttons */
+.allproj-btnwrap {
+  display: flex;
+  gap: 15px;
+  margin: 15px 20px 0;
+}
+
+.allproj-githubbtn {
+  background: #333;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.allproj-githubbtn:hover {
+  background: black;
+}
+
+.allproj-livebtn {
+  background: #2ecc71;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.allproj-livebtn:hover {
+  background: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 990px) {
+  .allproj-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .allproj-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ==========================
+   RESPONSIVE - ALL PROJECTS SECTION
+========================== */
+
+/* Medium devices (tablets, < 992px) */
+@media (max-width: 992px) {
+  .allproj-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .allproj-title {
+    font-size: 28px;
+  }
+
+  .allproj-card-title {
+    font-size: 20px;
+  }
+
+  .allproj-card-desc,
+  .allproj-features li {
+    font-size: 14px;
+  }
+
+  .allproj-techbadges span {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  .allproj-githubbtn,
+  .allproj-livebtn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+/* Small devices (mobiles, < 576px) */
+@media (max-width: 576px) {
+  .allproj-wrapper {
+    padding: 30px 15px;
+  }
+
+  .allproj-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Top bar adjustments */
+  .allproj-topbar {
+    position: relative;
+    justify-content: flex-start; /* back button stays left */
+    margin-bottom: 30px;
+  }
+
+  .allproj-backbtn {
+    font-size: 16px;
+  }
+
+  .allproj-backicon {
+    font-size: 16px;
+  }
+
+  .allproj-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    margin: 0;
+    text-align: center;
+  }
+
+  .allproj-card-title {
+    font-size: 18px;
+  }
+
+  .allproj-card-desc,
+  .allproj-features li {
+    font-size: 13px;
+  }
+
+  .allproj-techbadges span {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  .allproj-githubbtn,
+  .allproj-livebtn {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+}
+
+/* Extra small devices (very small mobiles, < 480px) */
+@media (max-width: 480px) {
+  .allproj-wrapper {
+    padding: 25px 10px;
+  }
+
+  .allproj-topbar {
+    margin-bottom: 25px;
+  }
+
+  .allproj-backbtn {
+    font-size: 15px;
+    gap: 6px;
+  }
+
+  .allproj-backicon {
+    font-size: 14px;
+  }
+
+  .allproj-title {
+    font-size: 20px;
+  }
+
+  .allproj-card-title {
+    font-size: 16px;
+    margin: 15px 15px 6px;
+  }
+
+  .allproj-card-desc,
+  .allproj-features li {
+    font-size: 12px;
+  }
+
+  .allproj-techbadges {
+    margin: 15px 15px;
+    gap: 8px;
+  }
+
+  .allproj-techbadges span {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .allproj-githubbtn,
+  .allproj-livebtn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
